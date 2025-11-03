@@ -1,0 +1,882 @@
+/* RESET GENERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #e3f2fd, #ffffff);
+  color: #333;
+  line-height: 1.8;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: black;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: red;
+}
+
+.burguer {
+  display: none;
+  flex-direction: column;
+  gap: 0.3rem;
+  cursor: pointer;
+}
+
+.burguer span {
+  width: 25px;
+  height: 3px;
+  background: white;
+}
+
+/* HERO SECTION */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  text-align: center;
+  padding: 4rem 2rem;
+  background: url('../img/deportes-bg.jpg') no-repeat center/cover;
+  color: black;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Animación de entrada */
+.hero-section h1,
+.hero-section h2,
+.hero-section p,
+.btn-primary {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 1s ease-out forwards;
+}
+
+.hero-section h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+  animation-delay: 0.2s;
+}
+
+.hero-section h2 {
+  font-size: 2rem;
+  margin-top: 1rem;
+  font-weight: 600;
+  animation-delay: 0.4s;
+}
+
+.hero-section p {
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+  max-width: 700px;
+  animation-delay: 0.6s;
+}
+
+/* Botón llamativo */
+.btn-primary {
+  background: #ff6f00;
+  color: white;
+  padding: 1rem 2.2rem;
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 50px;
+  transition: background 0.3s, transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  animation-delay: 0.8s;
+}
+
+.btn-primary:hover {
+  background: #e65100;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Animación */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* TARJETAS DEPORTES */
+.cards-container {
+  padding: 3rem 2rem;
+  background: white;
+}
+
+.cards-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  color: #0d47a1;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+.card h3 {
+  margin: 1rem 0;
+  font-size: 1.5rem;
+}
+
+.card p {
+  padding: 0 1rem 1rem;
+  font-size: 1rem;
+}
+.cards-container {
+  padding: 2rem;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.card {
+  background: linear-gradient(145deg, #ffffff, #e6e6e6);
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 4px solid #2e7d32;
+  transition: filter 0.3s ease;
+}
+
+.card:hover img {
+  filter: brightness(1.1) contrast(1.1);
+}
+
+.card h3 {
+  font-size: 1.6rem;
+  color: #2e7d32;
+  margin: 1rem 0 0.5rem;
+}
+
+.card p {
+  font-size: 1rem;
+  padding: 0 1rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+.btn-primary {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #388e3c;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #2e7d32;
+}
+/* LISTA DE CONTENIDOS */
+.intro-lista {
+  background: #fff;
+  padding: 3rem 2rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.intro-lista h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #0d47a1;
+}
+
+.intro-lista ul {
+  list-style: none;
+  padding-left: 0;
+  font-size: 1.1rem;
+  line-height: 2;
+}
+
+.intro-lista li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* EFEMÉRIDES */
+.efemerides {
+  background: #e3f2fd;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 1000px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.efemerides h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #1565c0;
+  text-align: center;
+}
+
+.efemerides p {
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+}
+
+/* ESTADÍSTICAS */
+.estadisticas {
+  background: #ffffff;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 1000px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.estadisticas h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #0d47a1;
+  text-align: center;
+}
+
+.estadisticas ul {
+  list-style: none;
+  padding-left: 0;
+  font-size: 1.1rem;
+  line-height: 2;
+}
+
+/* CITA MOTIVADORA */
+.inicio-cita {
+  background: #f1f8e9;
+  padding: 2rem;
+  margin: 2rem auto;
+  max-width: 800px;
+  font-style: italic;
+  font-size: 1.2rem;
+  border-left: 5px solid #8bc34a;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* FOOTER */
+.footer {
+  background: #0d47a1;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-lista,
+  .efemerides,
+  .estadisticas {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+}
+
+/* HISTORIA */
+.historia-deportes {
+  background: #ffffff;
+  padding: 3rem 2rem;
+  max-width: 1000px;
+  margin: 2rem auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.historia-deportes h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #0d47a1;
+  border-bottom: 2px solid #0d47a1;
+  padding-bottom: 0.5rem;
+}
+
+.historia-deportes h2 {
+  font-size: 2rem;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  color: #1565c0;
+  border-left: 5px solid #1565c0;
+  padding-left: 1rem;
+}
+
+.historia-deportes p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.historia-deportes ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 2rem;
+}
+
+.historia-deportes ul li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.historia-deportes ul li::before {
+  content: "📌";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1rem;
+  color: #ff6f00;
+}
+
+@media (max-width: 768px) {
+  .historia-deportes {
+    padding: 2rem 1rem;
+  }
+
+  .historia-deportes h1 {
+    font-size: 2rem;
+  }
+
+  .historia-deportes h2 {
+    font-size: 1.5rem;
+  }
+
+  .historia-deportes p,
+  .historia-deportes ul li {
+    font-size: 1rem;
+  }
+}
+/* FÚTBOL - HISTORIA GENERAL */
+.futbol {
+  background: #ffffff;
+  padding: 3rem 2rem;
+  margin: 2rem auto;
+  max-width: 1000px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  color: black;
+}
+
+.futbol h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: black;
+  border-bottom: 2px solid #2e7d32;
+  padding-bottom: 0.5rem;
+}
+
+.futbol h3 {
+  font-size: 1.8rem;
+  margin-top: 2rem;
+  color: #388e3c;
+  border-left: 4px solid #388e3c;
+  padding-left: 0.8rem;
+}
+
+.futbol h4 {
+  font-size: 1.4rem;
+  margin-top: 2rem;
+  color: #388e3c;
+  border-left: 4px solid #388e3c;
+  padding-left: 0.8rem;
+}
+
+.futbol p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.futbol blockquote {
+  background: #fcffc3;
+  border-left: 5px solid #388e3c;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* CUADRO PARA LOS 11 CLUBES */
+.clubes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 2rem 0;
+  list-style: none;
+  padding: 1rem;
+  background: #f1f8e9;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.clubes li {
+  background: #ffffff;
+  border-left: 5px solid #2e7d32;
+  padding: 1rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #388e3c;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  position: relative;
+  padding-left: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.clubes li::before {
+  content: "⚽";
+  position: absolute;
+  left: 0.8rem;
+  top: 1rem;
+  font-size: 1rem;
+  color: #ff6f00;
+}
+
+.clubes li:hover {
+  transform: scale(1.05);
+  background: #e0f2f1;
+}
+/* REGLAS DEL FÚTBOL */
+.reglas-futbol {
+  background: #f9f9f9;
+  padding: 2.5rem;
+  margin: 2rem auto;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  color: green;
+}
+
+.reglas-futbol h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: black;
+}
+
+.reglas-futbol h3 {
+  font-size: 1.6rem;
+  margin-top: 2rem;
+  color: black;
+  padding-left: 0.8rem;
+}
+
+.reglas-futbol p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.reglas-futbol ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.reglas-futbol ul li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.reglas-futbol ul li::before {
+  content: "⚽";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1rem;
+  color: #ff6f00;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .futbol,
+  .reglas-futbol {
+    padding: 2rem 1rem;
+  }
+
+  .futbol h2,
+  .reglas-futbol h2 {
+    font-size: 2rem;
+  }
+
+  .futbol h3,
+  .reglas-futbol h3 {
+    font-size: 1.3rem;
+  }
+
+  .futbol h4 {
+    font-size: 1.2rem;
+  }
+
+  .futbol p,
+  .reglas-futbol p,
+  .clubes li,
+  .reglas-futbol ul li {
+    font-size: 1rem;
+  }
+
+  .clubes {
+    grid-template-columns: 1fr;
+  }
+}
+/* VOLEIBOL - HISTORIA */
+.voleibol {
+  background: #e3f2fd;
+  padding: 3rem 2rem;
+  margin: 2rem auto;
+  max-width: 1000px;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  color: #0d47a1;
+}
+
+.voleibol .contenido h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #1565c0;
+  border-bottom: 2px solid #1565c0;
+  padding-bottom: 0.5rem;
+}
+
+.voleibol .contenido h3 {
+  font-size: 1.8rem;
+  margin-top: 2rem;
+  color: #1976d2;
+  border-left: 4px solid #1976d2;
+  padding-left: 0.8rem;
+}
+
+.voleibol .contenido h4 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  color: #1e88e5;
+  border-left: 4px solid #1e88e5;
+  padding-left: 0.8rem;
+}
+
+.voleibol .contenido p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.voleibol .contenido blockquote {
+  background: #bbdefb;
+  border-left: 5px solid #1e88e5;
+  padding: 1rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* VOLEIBOL - REGLAS */
+.reglas-voleibol {
+  background: #ffffff;
+  padding: 3rem 2rem;
+  margin: 2rem auto;
+  max-width: 1000px;
+  border-radius: 14px;
+  border-top: 6px solid #1e88e5;
+  box-shadow: 0 6px 14px rgba(30, 136, 229, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  color: #1a237e;
+}
+
+.reglas-voleibol h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #0d47a1;
+  letter-spacing: 1px;
+}
+
+.reglas-voleibol h3 {
+  font-size: 1.6rem;
+  margin-top: 2.5rem;
+  color: #1565c0;
+  padding-left: 0.8rem;
+  border-left: 4px solid #1565c0;
+}
+
+.reglas-voleibol p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  color: #263238;
+}
+
+/* LISTAS DE REGLAS EN CUADRO */
+.reglas-voleibol ul {
+  list-style: none;
+  padding: 1.5rem 1.5rem 1rem;
+  margin: 1.5rem 0;
+  background: #e3f2fd;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px #bbdefb;
+}
+
+.reglas-voleibol ul li {
+  position: relative;
+  padding-left: 2rem;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  color: #0d47a1;
+  line-height: 1.6;
+}
+
+.reglas-voleibol ul li::before {
+  content: "🏐";
+  position: absolute;
+  left: 0;
+  top: 0.1rem;
+  font-size: 1rem;
+  color: #ff6f00;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .voleibol,
+  .reglas-voleibol {
+    padding: 2rem 1rem;
+  }
+
+  .voleibol .contenido h2,
+  .reglas-voleibol h2 {
+    font-size: 2rem;
+  }
+
+  .voleibol .contenido h3,
+  .reglas-voleibol h3 {
+    font-size: 1.4rem;
+  }
+
+  .voleibol .contenido h4 {
+    font-size: 1.2rem;
+  }
+
+  .voleibol .contenido p,
+  .reglas-voleibol p,
+  .reglas-voleibol ul li {
+    font-size: 1rem;
+  }
+}
+/* BALONCESTO - ESTILO ENÉRGICO */
+.Baloncesto {
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+  padding: 3rem 2rem;
+  margin: 2rem auto;
+  max-width: 1000px;
+  border-radius: 20px 20px 0 0;
+  box-shadow: 0 8px 20px rgba(255, 87, 34, 0.2);
+  font-family: 'Segoe UI', sans-serif;
+  color: #4e342e;
+  border-top: 8px solid #ff5722;
+  border-left: 4px solid #ff7043;
+}
+
+.Baloncesto .contenido h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #e65100;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 3px dashed #ff8a65;
+  padding-bottom: 0.5rem;
+}
+
+.Baloncesto .contenido h3 {
+  font-size: 2rem;
+  margin-top: 2rem;
+  color: #d84315;
+  border-left: 6px solid #ff7043;
+  padding-left: 1rem;
+  background: #ffe0b2;
+  border-radius: 6px;
+}
+
+.Baloncesto .contenido h4 {
+  font-size: 1.7rem;
+  margin-top: 2rem;
+  color: #bf360c;
+  border-left: 6px solid #ff5722;
+  padding-left: 1rem;
+  background: #fff3e0;
+  border-radius: 6px;
+}
+
+.Baloncesto .contenido h5 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+  color: #ff6f00;
+  border-left: 6px solid #ffa726;
+  padding-left: 1rem;
+  background: #fff8e1;
+  border-radius: 6px;
+}
+
+.Baloncesto .contenido p {
+  font-size: 1.2rem;
+  line-height: 1.9;
+  margin-bottom: 1.5rem;
+  color: #3e2723;
+}
+
+.Baloncesto .contenido blockquote {
+  background: #ffe0b2;
+  border-left: 8px solid #ff9800;
+  padding: 1.2rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  font-size: 1.1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+  color: #5d4037;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .Baloncesto {
+    padding: 2rem 1rem;
+  }
+
+  .Baloncesto .contenido h2 {
+    font-size: 2.2rem;
+  }
+
+  .Baloncesto .contenido h3 {
+    font-size: 1.6rem;
+  }
+
+  .Baloncesto .contenido h4 {
+    font-size: 1.4rem;
+  }
+
+  .Baloncesto .contenido h5 {
+    font-size: 1.2rem;
+  }
+
+  .Baloncesto .contenido p,
+  .Baloncesto .contenido blockquote {
+    font-size: 1rem;
+  }
+}
